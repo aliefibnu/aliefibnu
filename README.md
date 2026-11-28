@@ -8,18 +8,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Alief%20Ibnu%20Hamdani&fontSize=42&f
-ontColor=fff&animation=twinkling&fontAlignY=32&desc=Fullstack%20Software%20Developer%20%7C%20Founder%20%40%20PT%20Inteka%20Teknologi%20Nusantara&descAlignY=55&de
-scSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Alief%20Ibnu%20Hamdani&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Fullstack%20Software%20Developer%20%7C%20Founder%20%40%20PT%20Inteka%20Teknologi%20Nusantara&descAlignY=55&descSize=16" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=6AD3F7&center=true&vCenter=true&width=750&lines=Fullstack+Software+Developer+%
-26+Founder+%F0%9F%9A%80;TypeScript+%7C+Angular+%7C+Astro+%7C+Tailwind+CSS+%7C+NestJS+%7C+Supabase+%7C+Cloudflare+R2;Founder+%26+Director+%40+PT+Inteka+Teknologi+
-Nusantara;Fullstack+Developer+Intern+%40+PT+Inforsys+Indonesia;Software+Engineering+Student+%40+SMK+Negeri+7+Batam+%F0%9F%87%AE%F0%9F%87%A9;Portfolio+%E2%86%92+a
-liefibnu.pages.dev)](https://aliefibnu.pages.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6AD3F7&center=true&vCenter=true&width=820&lines=Fullstack+Software+Developer+%26+Founder+%F0%9F%9A%80;TypeScript+%7C+Angular+%7C+Astro+%7C+Tailwind+CSS+%7C+NestJS+%7C+Supabase+%7C+R2;Founder+%26+Director+%40+PT+Inteka+Teknologi+Nusantara;Fullstack+Developer+Intern+%40+PT+Inforsys+Indonesia;Software+Engineering+Student+%40+SMK+Negeri+7+Batam+%F0%9F%87%AE%F0%9F%87%A9;Portfolio+%E2%86%92+aliefibnu.pages.dev)](https://aliefibnu.pages.dev)
 
 </div>
 
@@ -27,15 +22,11 @@ liefibnu.pages.dev)](https://aliefibnu.pages.dev)
 
 ## 👨‍💻 About Me
 
-Hi there! I'm **Alief Ibnu Hamdani** — a **Software Engineering (RPL)** student at **SMK Negeri 7 Batam** (2024–2027), **Founder & Director of PT Inteka
-Teknologi Nusantara**, and a **Fullstack Software Developer Intern at PT Inforsys Indonesia**.
+Hi there! I'm **Alief Ibnu Hamdani** — a **Software Engineering (RPL)** student at **SMK Negeri 7 Batam** (2024–2027), **Founder & Director of PT Inteka Teknologi Nusantara**, and a **Fullstack Software Developer Intern at PT Inforsys Indonesia**.
 
-I specialize in **Fullstack Web Development** and **Backend Architecture**, building multi-tenant SaaS products and production web applications with
-**TypeScript**, **Angular**, **Astro**, **Tailwind CSS**, **NestJS**, **Supabase**, and **Cloudflare R2**.
+I specialize in **Fullstack Web Development** and **Backend Architecture**, building multi-tenant SaaS products and production web applications with **TypeScript**, **Angular**, **Astro**, **Tailwind CSS**, **NestJS**, **Supabase**, and **Cloudflare R2**.
 
-Beyond product engineering, I sharpen my problem-solving skills through software competitions and robotics — earning **2nd Place in the Riau Islands Provincial
-LKS (SMA/SMK) in SaaS Web Development** and reaching **National Finalist at NATIONAL AIROC 2026**. Away from the keyboard, I enjoy playing futsal ⚽ and learning
-German toward B1 proficiency.
+Beyond product engineering, I sharpen my problem-solving skills through software competitions and robotics — earning **2nd Place in the Riau Islands Provincial LKS (SMA/SMK) in SaaS Web Development** and reaching **National Finalist at NATIONAL AIROC 2026**. Away from the keyboard, I enjoy playing futsal ⚽ and learning German toward B1 proficiency.
 
 ```ts
 const aliefIbnuHamdani = {
@@ -134,15 +125,11 @@ const aliefIbnuHamdani = {
 
 | 🔧 Area | 💡 What I Do |
 |---|---|
-| **Multi-Tenant SaaS & Web Apps** | Building scalable, modular web products from scratch to production with **TypeScript**, **Angular**, **Astro**, and
-**Tailwind CSS** |
-| **Backend & Serverless Architecture** | Designing RESTful APIs, RBAC/RLS security, and serverless workflows using **NestJS**, **Hono**, **Supabase Edge
-Functions**, and **Laravel** |
-| **Database & Cloud Storage** | Relational schema modeling and object storage pipelines powered by **Supabase**, **Neon Postgres**, **PostgreSQL**, and
-**Cloudflare R2** |
+| **Multi-Tenant SaaS & Web Apps** | Building scalable, modular web products from scratch to production with **TypeScript**, **Angular**, **Astro**, and **Tailwind CSS** |
+| **Backend & Serverless Architecture** | Designing RESTful APIs, RBAC/RLS security, and serverless workflows using **NestJS**, **Hono**, **Supabase Edge Functions**, and **Laravel** |
+| **Database & Cloud Storage** | Relational schema modeling and object storage pipelines powered by **Supabase**, **Neon Postgres**, **PostgreSQL**, and **Cloudflare R2** |
 | **Mobile Development** | Developing cross-platform mobile apps with **Flutter**, **React Native**, and **Capacitor** |
-| **IoT & Microcontrollers** | Building embedded firmware and autonomous robotics control pipelines with **ESP32**, **ESP8266**, **Arduino Uno & Nano**, and
-**Leanbot** |
+| **IoT & Microcontrollers** | Building embedded firmware and autonomous robotics control pipelines with **ESP32**, **ESP8266**, **Arduino Uno & Nano**, and **Leanbot** |
 | **Deployment & Systems** | Production deployment and server setup across **Cloudflare Pages**, **Vercel**, **Nginx**, **Git**, and **Xubuntu Linux** |
 
 ---
@@ -150,12 +137,10 @@ Functions**, and **Laravel** |
 ## 🏢 Work Experience
 
 ### 🚀 Founder & Director — PT Inteka Teknologi Nusantara *(December 2026 – Present)*
-- Leading product vision, system architecture, and full-cycle software delivery for multi-tenant SaaS solutions including vocational internship management
-(**Praxia**) and school career ecosystems (**Tracera**).
+- Leading product vision, system architecture, and full-cycle software delivery for multi-tenant SaaS solutions including vocational internship management (**Praxia**) and school career ecosystems (**Tracera**).
 
 ### 💻 Fullstack Software Developer Intern — PT Inforsys Indonesia *(August 2026 – February 2027)*
-- Developing and maintaining enterprise web applications end-to-end in an on-site engineering environment, implementing reactive frontend state management,
-role-based access control, and backend API integrations.
+- Developing and maintaining enterprise web applications end-to-end in an on-site engineering environment, implementing reactive frontend state management, role-based access control, and backend API integrations.
 
 ---
 
@@ -163,24 +148,15 @@ role-based access control, and backend API integrations.
 
 | Project | Overview | Stack | Link |
 |---|---|---|---|
-| **Praxia** | Multi-tenant SaaS platform for vocational internship (PKL) administration, attendance, activity logging & evaluation | `Angular` `TypeScript`
-`Supabase` `Cloudflare R2` | [Website](https://praxia-inteka.pages.dev) |
-| **Tracera** | Multi-tenant SaaS ecosystem for SMA/SMK alumni tracer studies and integrated BKK career portals | `Angular` `TypeScript` `Supabase` `Cloudflare
-R2` | *Ongoing* |
-| **Autonoma** | Single-tenant SaaS workspace for developing, debugging & deploying autonomous IoT robot pipelines (featured at NATIONAL AIROC 2026) | `Vue.js`
-`TypeScript` `IoT Robotics` | [Website](https://autonoma-skaju.pages.dev) |
-| **HLS Radar** | Firefox browser extension inspecting network requests & DOM sources in real time for HLS (`.m3u8`) and non-HLS streams | `JavaScript`
-`WebExtensions` `HLS` | [Source](https://github.com/aliefibnu/FIrefox-HLS-Finder) |
-| **Portalis** | Custom Minecraft Bedrock (MCPE) behavior pack delivering a configurable interactive server navigation menu | `TypeScript` `Bedrock Script API` |
-[Source](https://github.com/aliefibnu/mcpe-server-menu) |
-| **SkyMetric** | ESP32 Dev Module firmware reading DHT22 & GUVA UV sensors and streaming live telemetry to Blynk | `ESP32` `C++` `Blynk IoT` |
-[Source](https://github.com/aliefibnu/SkyMetric) |
-| **Benerin Dong** | Civic-school web platform for reporting damaged school facilities and tracking repairs transparently | `Next.js` `TypeScript` `Supabase` |
-[Website](https://benerin-dong.vercel.app) |
-| **Beacon** | Express.js IoT monitoring dashboard for ingesting, validating & visualizing ESP32 REST API telemetry | `Express.js` `Node.js` `ESP32` |
-[Source](https://github.com/aliefibnu/expressjs-iot-dashboard) |
-| **Instagram Unfollow Checker** | Client-side web utility for comparing follower datasets and identifying non-followers | `TypeScript` `Tailwind CSS` |
-[Website](https://ig-unfol.vercel.app) |
+| **Praxia** | Multi-tenant SaaS platform for vocational internship (PKL) administration, attendance, activity logging & evaluation | `Angular` `TypeScript` `Supabase` `Cloudflare R2` | [Website](https://praxia-inteka.pages.dev) |
+| **Tracera** | Multi-tenant SaaS ecosystem for SMA/SMK alumni tracer studies and integrated BKK career portals | `Angular` `TypeScript` `Supabase` `Cloudflare R2` | *Ongoing* |
+| **Autonoma** | Single-tenant SaaS workspace for developing, debugging & deploying autonomous IoT robot pipelines (featured at NATIONAL AIROC 2026) | `Vue.js` `TypeScript` `IoT Robotics` | [Website](https://autonoma-skaju.pages.dev) |
+| **HLS Radar** | Firefox browser extension inspecting network requests & DOM sources in real time for HLS (`.m3u8`) and non-HLS streams | `JavaScript` `WebExtensions` `HLS` | [Source](https://github.com/aliefibnu/FIrefox-HLS-Finder) |
+| **Portalis** | Custom Minecraft Bedrock (MCPE) behavior pack delivering a configurable interactive server navigation menu | `TypeScript` `Bedrock Script API` | [Source](https://github.com/aliefibnu/mcpe-server-menu) |
+| **SkyMetric** | ESP32 Dev Module firmware reading DHT22 & GUVA UV sensors and streaming live telemetry to Blynk | `ESP32` `C++` `Blynk IoT` | [Source](https://github.com/aliefibnu/SkyMetric) |
+| **Benerin Dong** | Civic-school web platform for reporting damaged school facilities and tracking repairs transparently | `Next.js` `TypeScript` `Supabase` | [Website](https://benerin-dong.vercel.app) |
+| **Beacon** | Express.js IoT monitoring dashboard for ingesting, validating & visualizing ESP32 REST API telemetry | `Express.js` `Node.js` `ESP32` | [Source](https://github.com/aliefibnu/expressjs-iot-dashboard) |
+| **Instagram Unfollow Checker** | Client-side web utility for comparing follower datasets and identifying non-followers | `TypeScript` `Tailwind CSS` | [Website](https://ig-unfol.vercel.app) |
 
 ---
 
@@ -204,9 +180,7 @@ R2` | *Ongoing* |
 
 <div align="center">
 
-<img
-src="https://github-readme-stats.vercel.app/api?username=aliefibnu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
-height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=aliefibnu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliefibnu&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 </div>
