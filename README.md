@@ -8,8 +8,7 @@
 
 <div align="center">
 
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Alief%20Ibnu%20Hamdani&fontSize=42&f
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Alief%20Ibnu%20Hamdani&fontSize=42&f
 ontColor=fff&animation=twinkling&fontAlignY=32&desc=Fullstack%20Software%20Developer%20%7C%20Founder%20%40%20PT%20Inteka%20Teknologi%20Nusantara&descAlignY=55&de
 scSize=16" width="100%"/>
 
@@ -17,8 +16,7 @@ scSize=16" width="100%"/>
 
 <div align="center">
 
-[![Typing
-SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=6AD3F7&center=true&vCenter=true&width=750&lines=Fullstack+Software+Developer+%
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=6AD3F7&center=true&vCenter=true&width=750&lines=Fullstack+Software+Developer+%
 26+Founder+%F0%9F%9A%80;TypeScript+%7C+Angular+%7C+Astro+%7C+Tailwind+CSS+%7C+NestJS+%7C+Supabase+%7C+Cloudflare+R2;Founder+%26+Director+%40+PT+Inteka+Teknologi+
 Nusantara;Fullstack+Developer+Intern+%40+PT+Inforsys+Indonesia;Software+Engineering+Student+%40+SMK+Negeri+7+Batam+%F0%9F%87%AE%F0%9F%87%A9;Portfolio+%E2%86%92+a
 liefibnu.pages.dev)](https://aliefibnu.pages.dev)
